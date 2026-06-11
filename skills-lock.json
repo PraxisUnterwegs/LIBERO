@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "repository-analyzer": {
+      "source": "smithery.ai",
+      "sourceType": "well-known",
+      "computedHash": "c7ed94564577f452ba3388ada9c470c777fd5cfcd62145b044135bbe8721073d"
+    }
+  }
+}
